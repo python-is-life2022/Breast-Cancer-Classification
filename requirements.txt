@@ -1,0 +1,6 @@
+python== 3.12.13
+scikit-learn==1.6.1
+numpy==2.0.2
+pandas==2.2.2
+matplotlib==3.10.0
+seaborn==0.13.2
