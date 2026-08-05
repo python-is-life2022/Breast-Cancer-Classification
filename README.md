@@ -40,7 +40,7 @@ Dataset characteristics:
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/breast-cancer-classification.git
+git clone https://github.com/python-is-life2022/breast-cancer-classification.git
 cd breast-cancer-classification
 ```
 
